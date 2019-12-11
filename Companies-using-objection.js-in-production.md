@@ -22,6 +22,9 @@ Following is a list of some publicly known entities who are using objection.js i
 * [Hapi Pal](https://hapipal.com/)
 * [HeyDoctor](https://www.heydoctor.co/)
 
+**I**
+* [Inquisitive](https://inquisitive.com)
+
 **L**
 * [Looop](https://www.looop.co/)
 
