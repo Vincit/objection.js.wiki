@@ -2,6 +2,7 @@ Following is a list of some publicly known entities who are using objection.js i
 
 **B**
 * [Big Room Studios](https://www.bigroomstudios.com/)
+* [BitMidi](https://bitmidi.com/)
 * [Bloomon](https://www.bloomon.nl/)
 
 **C**
@@ -45,6 +46,9 @@ Following is a list of some publicly known entities who are using objection.js i
 * [Stylisted](https://stylisted.com/)
 * [Surnet Telecom](https://www.surnet.io/)
 
+**U**
+* [Upsolve](https://upsolve.org)
+
 **V**
 * [Vincit](https://www.vincit.fi/)
 * [Viv Labs (Samsung Bixby Development)](http://viv.ai/)
@@ -52,6 +56,6 @@ Following is a list of some publicly known entities who are using objection.js i
 
 **Contributing Note**
 * If you also want to showcase your company in the list above, you can do either one of two things -
-  1. You can edit this wiki, add your company name with url and submit a pull request.
+  1. You can edit this wiki yourself and add your company name with url.
   2. You can also add a comment with your company and details in the issue [#1069](https://github.com/Vincit/objection.js/issues/1069) which tracks this.
 * If however, you prefer not to publicly showcase your organization in the list above, please submit an issue and it will be removed from the list.
