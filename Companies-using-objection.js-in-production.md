@@ -43,6 +43,7 @@ Following is a list of some publicly known entities who are using objection.js i
 * [Seegno](https://seegno.com)
 * [Shift4 Payments](https://www.shift4.com/)
 * [Social Native](https://www.socialnative.com/)
+* [StoreKit](https://storekit.com/)
 * [Stylisted](https://stylisted.com/)
 * [Surnet Telecom](https://www.surnet.io/)
 
