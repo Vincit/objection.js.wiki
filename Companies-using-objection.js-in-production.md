@@ -51,6 +51,7 @@ Following is a list of some publicly known entities who are using objection.js i
 * [Upsolve](https://upsolve.org)
 
 **V**
+* [Vatrin](https://ps.vatrin.com)
 * [Vincit](https://www.vincit.fi/)
 * [Viv Labs (Samsung Bixby Development)](http://viv.ai/)
 
